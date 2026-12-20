@@ -4,7 +4,6 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 import java.util.Arrays;
-import java.util.Collections;
 import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -85,7 +84,7 @@ class MovieModelTest {
     @Test
     void compareTo_sortsList_inAscendingOrder() {
         List<Movie> movies = Arrays.asList(movie(3000), movie(1000), movie(2000));
-        Collections.sort(movies);
+        movies.sort(null);
         assertEquals(1000, movies.get(0).getMID());
         assertEquals(2000, movies.get(1).getMID());
         assertEquals(3000, movies.get(2).getMID());

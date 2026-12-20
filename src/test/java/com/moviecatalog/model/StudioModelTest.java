@@ -4,7 +4,6 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 import java.util.Arrays;
-import java.util.Collections;
 import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -80,7 +79,7 @@ class StudioModelTest {
     @Test
     void compareTo_sortsList_inAscendingOrder() {
         List<Studio> studios = Arrays.asList(studio(30), studio(10), studio(20));
-        Collections.sort(studios);
+        studios.sort(null);
         assertEquals(10, studios.get(0).getSID());
         assertEquals(20, studios.get(1).getSID());
         assertEquals(30, studios.get(2).getSID());
